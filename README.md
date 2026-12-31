@@ -1,6 +1,6 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
 >
-> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/backgammon/), or [browse all samples](https://explore-in-hmos.github.io/).
+> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/backgammon/), or [browse all samples](https://explore-in-hmos.github.io/). New here? Read the [introduction article](https://medium.com/huawei-developers/600-open-source-samples-for-building-harmonyos-apps-24bbb370caf6).
 
 # Backgammon Wearable
 Backgammon Wearable is a fully-featured Backgammon game built for HarmonyOS smartwatches. Play against an AI opponent or pass the device between two players, complete with match scoring, a doubling cube, haptic feedback, and multiple board themes.
